@@ -27,5 +27,5 @@ Here are a few examples of how DAM can be utilized:
 **Transaction Management:** DAM provides transaction management capabilities, ensuring data integrity and consistency. Developers can define transactions and group multiple data operations together, allowing them to commit or rollback changes as a single atomic unit.
 
 ## Conclusion
-DAM (Data Access Manager) is a valuable tool that simplifies data access and management in software applications. With its intuitive APIs, query building capabilities, connection management, caching, and error handling mechanisms, DAM empowers developers to focus on their core application logic while abstracting the complexities of interacting with the data layer.
+**DAM (Data Access Manager)** is a valuable tool that simplifies data access and management in software applications. With its intuitive APIs, query building capabilities, connection management, caching, and error handling mechanisms, DAM empowers developers to focus on their core application logic while abstracting the complexities of interacting with the data layer.
 
